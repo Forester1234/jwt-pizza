@@ -24,13 +24,13 @@ Self attacks
 
     | Item | Result |
     | :---: | :---: |
-    | Date |  |
-    | Target |  |
-    | Classification |  |
-    | Severity |  |
-    | Description |  |
-    | Images |  |
-    | Corrections |  |
+    | Date | December 6, 2026 |
+    | Target | https://pizza.foresterspizzawebsite.click/ |
+    | Classification | Broken Access Control |
+    | Severity | 1 |
+    | Description | Modified Get request from a diner account acquired user info |
+    | Images | <img width="901" height="673" alt="Screenshot 2026-12-06 at 10 24 28 PM" src="https://github.com/user-attachments/assets/3a83ebad-105a-43ac-8617-efe746b3c0a5" /> Diner requested user-listing and received the names, emails, roles, and franchise id's of other users |
+    | Corrections | Require administrator authorization for user-listing endpoint |
 
     | Item | Result |
     | :---: | :---: |
