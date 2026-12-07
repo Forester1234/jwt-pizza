@@ -34,23 +34,23 @@ Justin Forester Chapman and Steven Brown
 
 | Item | Result |
 | :---: | :---: |
-| Date | December 6, 2026 |
+| Date | December 7, 2026 |
 | Target | https://pizza.foresterspizzawebsite.click/ |
 | Classification | Mishandled Exceptions |
 | Severity | 1 |
 | Description | A ' in the Username of the caused an error, which returned MySQL error details, internal file paths, function names, and stack traces |
-| Images | <img width="701" height="550" alt="Screenshot 2026-12-07 at 9 54 25 AM" src="https://github.com/user-attachments/assets/24b138d4-4c14-493a-a61f-a73f29e5b756" /> |
+| Images | <img width="701" height="550" alt="Screenshot 2026-12-07 at 9 54 25 AM" src="https://github.com/user-attachments/assets/24b138d4-4c14-493a-a61f-a73f29e5b756" /> Server information is sent to client |
 | Corrections | Have the backend’s default error handler in service.js not return err.message and err.stack to the client, keep that only send that in server-side logs |
 
 | Item | Result |
 | :---: | :---: |
-| Date |  |
-| Target |  |
-| Classification |  |
-| Severity |  |
-| Description |  |
-| Images |  |
-| Corrections |  |
+| Date | December 7, 2026 |
+| Target | https://pizza.foresterspizzawebsite.click/ |
+| Classification | Insecure Design |
+| Severity | 3 |
+| Description | The price value of the JSON order request can be modified |
+| Images | <img width="701" height="550" alt="Screenshot 2026-12-07 at 11 37 08 AM" src="https://github.com/user-attachments/assets/33334f60-3217-4e21-8cee-3f10e6c6ac3d" /> jeff frank ordered 3 pizzas for free |
+| Corrections | The backend should retrieve menu prices directly from the database and calculate order totals server-side. |
   
 ### Steven Brown:
 | Item | Result |
