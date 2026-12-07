@@ -34,13 +34,13 @@ Justin Forester Chapman and Steven Brown
 
 | Item | Result |
 | :---: | :---: |
-| Date |  |
-| Target |  |
-| Classification |  |
-| Severity |  |
-| Description |  |
-| Images |  |
-| Corrections |  |
+| Date | December 6, 2026 |
+| Target | https://pizza.foresterspizzawebsite.click/ |
+| Classification | Mishandled Exceptions |
+| Severity | 1 |
+| Description | A ' in the Username of the caused an error, which returned MySQL error details, internal file paths, function names, and stack traces |
+| Images | <img width="701" height="550" alt="Screenshot 2026-12-07 at 9 54 25 AM" src="https://github.com/user-attachments/assets/24b138d4-4c14-493a-a61f-a73f29e5b756" /> |
+| Corrections | Have updateUser() function use parameterized queries |
 
 | Item | Result |
 | :---: | :---: |
