@@ -208,8 +208,10 @@ Justin Forester Chapman and Steven Brown
 
 ## Combined summary of learnings
 Forester: I learned to include certain functionality in the backend such as error reporting, price calculation, and administrator authorization. I also learned to scrub user inputs so they can't do SQL injections.
+
 Steven Brown: I learned that the client should never have the power to pass on data that the server should own. I also learned more about SQL injection and how to prevent it.
 
 ## Star Rating.
 J. Forester Chapman: 5 Stars
+
 Steven Brown: 5 Stars
